@@ -36,7 +36,7 @@ console_log = "1"
 cot = { git = "https://github.com/cot-rs/cot.git", rev = "b06e781865a9a67328a8b088a46f9e1ae555f386", default-features = false }
 dioxus = { version = "0.7", features = ["web", "router"] }
 getrandom = "0.4"
-gloo-net = "0.7"
+gloo-net = "0.8"
 gloo-timers = { version = "0.4", features = ["futures"] }
 js-sys = "0.3"
 indexmap = "2"
